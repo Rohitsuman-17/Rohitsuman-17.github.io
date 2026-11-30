@@ -1037,21 +1037,6 @@ window.addEventListener('scroll', () => {
   else n.classList.remove('scrolled');
 });
 
-// ── TYPING (cycles through roles in the hero) ──
-(function(){
-  const roles = ['Suman.','Data-Driven Analyst.','Business Analytics Expert.','Power BI Specialist.','Marketing Analyst.','Financial Analyst.','IIT Madras Winner 🏆'];
-  const el = document.querySelector('.hero-name .grad');
-  if(!el) return;
-  let ri=0,ci=roles[0].length,del=false;
-  function tick(){
-    const r = roles[ri];
-    if(del){ ci--; if(ci===0){ del=false; ri=(ri+1)%roles.length; }}
-    else{ ci++; if(ci===r.length){ del=true; setTimeout(tick,1500); return; }}
-    el.textContent = r.slice(0,ci);
-    setTimeout(tick, del?38:75);
-  }
-  setTimeout(tick,2500);
-})();
 
 // ── PORTFOLIO FILTER ──
 function filterP(cat,el){
