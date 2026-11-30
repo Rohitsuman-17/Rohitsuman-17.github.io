@@ -922,7 +922,7 @@ footer{position:relative;z-index:1;background:rgba(8,4,15,0.8);border-top:1px so
   <section class="section">
     <div class="sw">
       <div class="eyebrow fade-up">Get In Touch</div>
-      <div class="sec-title fade-up d1">Contact</div>
+      <h2 class="sec-title fade-up d1">Contact</h2>
       <div class="sec-line fade-up d2"></div>
       <div class="contact-grid">
         <div class="fade-up d1">
@@ -933,45 +933,27 @@ footer{position:relative;z-index:1;background:rgba(8,4,15,0.8);border-top:1px so
               <a href="mailto:rohitsuman688@gmail.com" class="ci-item"><div class="ci-icon">✉️</div><div><div class="ci-label">Email</div><div class="ci-val">rohitsuman688@gmail.com</div></div></a>
               <a href="tel:+917976648706" class="ci-item"><div class="ci-icon">📞</div><div><div class="ci-label">Phone</div><div class="ci-val">+91 79766 48706</div></div></a>
               <a href="https://www.linkedin.com/in/rohit-suman-62681315a/" target="_blank" rel="noopener" class="ci-item"><div class="ci-icon">🔗</div><div><div class="ci-label">LinkedIn</div><div class="ci-val">rohit-suman-62681315a</div></div></a>
-              <a class="ci-item"><div class="ci-icon">💻</div><div><div class="ci-label">GitHub</div><div class="ci-val">Add your GitHub link here</div></div></a>
+              <a href="https://github.com/rohitsuman-17" target="_blank" rel="noopener" class="ci-item"><div class="ci-icon">💻</div><div><div class="ci-label">GitHub</div><div class="ci-val">github.com/rohitsuman-17</div></div></a>
               <div class="ci-item"><div class="ci-icon">📍</div><div><div class="ci-label">Location</div><div class="ci-val">Jaipur, India · Open to Remote</div></div></div>
             </div>
           </div>
         </div>
-        <div class="contact-form fade-up d2">
-          <div class="form-title">Send a Message ✦</div>
-          <div class="fg"><label class="fl">Your Name</label><input type="text" class="fi" placeholder="John Doe"></div>
-          <div class="fg"><label class="fl">Email Address</label><input type="email" class="fi" placeholder="john@company.com"></div>
-          <div class="fg"><label class="fl">Subject</label><input type="text" class="fi" placeholder="Internship / Collaboration / Project"></div>
-          <div class="fg"><label class="fl">Message</label><textarea class="ft" placeholder="Tell me about the opportunity..."></textarea></div>
-          <button class="form-btn" <form action="https://formspree.io/f/xgavavgp" method="POST">
-  <div class="fg">
-    <label class="fl">Your Name</label>
-    <input type="text" name="name" class="fi" placeholder="John Doe" required>
-  </div>
-  <div class="fg">
-    <label class="fl">Email</label>
-    <input type="email" name="email" class="fi" placeholder="john@company.com" required>
-  </div>
-  <div class="fg">
-    <label class="fl">Subject</label>
-    <input type="text" name="subject" class="fi" placeholder="Internship / Collaboration / Project" required>
-  </div>
-  <div class="fg">
-    <label class="fl">Message</label>
-    <textarea name="message" class="ft" placeholder="Tell me about the opportunity..." required></textarea>
-  </div>
-  <button type="submit" class="form-btn">Send Message →</button>
-  <p style="font-size:0.68rem;color:var(--text3);text-align:center;margin-top:0.75rem;">
-    Or email: rohitsuman688@gmail.com
-  </p>
-</form>>Send Message →</button>
-          <p style="font-size:0.7rem;color:var(--text3);text-align:center;margin-top:0.75rem;">Or email directly: rohitsuman688@gmail.com</p>
-        </div>
+        <form class="contact-form fade-up d2" id="contactForm" action="https://formspree.io/f/xgavavgp" method="POST">
+          <h3 class="form-title">Send a Message ✦</h3>
+          <div class="fg"><label class="fl" for="cf-name">Your Name</label><input id="cf-name" type="text" name="name" class="fi" placeholder="John Doe" autocomplete="name" required></div>
+          <div class="fg"><label class="fl" for="cf-email">Email Address</label><input id="cf-email" type="email" name="email" class="fi" placeholder="john@company.com" autocomplete="email" required></div>
+          <div class="fg"><label class="fl" for="cf-subject">Subject</label><input id="cf-subject" type="text" name="subject" class="fi" placeholder="Internship / Collaboration / Project" required></div>
+          <div class="fg"><label class="fl" for="cf-msg">Message</label><textarea id="cf-msg" name="message" class="ft" placeholder="Tell me about the opportunity..." required></textarea></div>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="form-btn">Send Message →</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p style="font-size:0.7rem;color:var(--text3);text-align:center;margin-top:0.25rem;">Or email directly: <a href="mailto:rohitsuman688@gmail.com" style="color:inherit;">rohitsuman688@gmail.com</a></p>
+        </form>
       </div>
     </div>
   </section>
 </div>
+</main>
 
 <footer>
   <div class="foot-inner">
