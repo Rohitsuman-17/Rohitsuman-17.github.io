@@ -1,1 +1,4 @@
-Every things can be Scraped.
+User-agent: *
+Allow: /
+
+Sitemap: https://rohitsuman-17.github.io/sitemap.xml
